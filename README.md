@@ -1,56 +1,16 @@
-# Email Verification Login System
+# React + Vite
 
-A simple email verification system that verifies users via link or code before allowing login.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## Features
+Currently, two official plugins are available:
 
-- User registration with email verification
-- Login with email verification requirement
-- Verification via 6-digit code or clickable link
-- Resend verification code functionality
-- JWT-based authentication
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## Setup Instructions
+## React Compiler
 
-### 1. Clone and Deploy to Vercel
+The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=YOUR_GITHUB_REPO_URL)
+## Expanding the ESLint configuration
 
-### 2. Environment Variables
-
-Set these environment variables in Vercel:
-
-- `MONGODB_URI`: MongoDB connection string
-- `JWT_SECRET`: Random secret for JWT tokens
-- `SMTP_HOST`: SMTP server host (e.g., smtp.gmail.com)
-- `SMTP_PORT`: SMTP port (e.g., 587)
-- `SMTP_USER`: Your email address
-- `SMTP_PASS`: Your email app password
-- `SMTP_FROM`: Sender email address
-- `BASE_URL`: Your Vercel app URL
-
-### 3. MongoDB Setup
-
-Use MongoDB Atlas (cloud) or any MongoDB provider.
-
-### 4. Email Setup
-
-For Gmail:
-- Enable 2-factor authentication
-- Generate an App Password
-- Use that password for `SMTP_PASS`
-
-## Local Development
-
-```bash
-# Install Vercel CLI
-npm install -g vercel
-
-# Link your project
-vercel link
-
-# Pull environment variables
-vercel env pull
-
-# Run development server
-vercel dev
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
